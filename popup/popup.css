@@ -1,0 +1,28 @@
+﻿* { box-sizing: border-box; }
+body { width: 380px; margin: 0; padding: 12px; font-family: system-ui, sans-serif; font-size: 13px; color: #111827; background: #f9fafb; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.header h1 { margin: 0; font-size: 16px; }
+button { cursor: pointer; border: 1px solid #d1d5db; background: #fff; border-radius: 5px; padding: 5px 9px; font-size: 12px; }
+button:hover { background: #f3f4f6; }
+#save-tab-btn { background: #1f2937; color: #fff; border-color: #1f2937; }
+.status { padding: 7px 9px; border-radius: 5px; margin-bottom: 8px; font-size: 12px; }
+.status.hidden { display: none; }
+.status.error { background: #fee2e2; color: #991b1b; }
+.status.info { background: #dcfce7; color: #166534; }
+.controls { display: flex; gap: 6px; margin-bottom: 10px; }
+.controls input { flex: 1; padding: 5px 8px; border: 1px solid #d1d5db; border-radius: 5px; font-size: 12px; }
+.controls select { padding: 5px; border: 1px solid #d1d5db; border-radius: 5px; font-size: 12px; background: #fff; }
+.clips-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; margin-bottom: 10px; }
+.clip-card { background: #fff; border: 1px solid #e5e7eb; border-left: 3px solid #2563eb; border-radius: 6px; padding: 8px; }
+.clip-card.read { opacity: 0.72; border-left-color: #9ca3af; }
+.clip-meta { display: flex; justify-content: space-between; margin-bottom: 4px; font-size: 11px; color: #6b7280; }
+.badge { padding: 1px 6px; border-radius: 4px; font-weight: 600; font-size: 10px; background: #e0e7ff; color: #1e40af; }
+.badge.page { background: #f3f4f6; color: #374151; }
+.clip-content { margin: 4px 0 6px; word-break: break-word; line-height: 1.4; }
+.clip-quote { font-style: italic; border-left: 2px solid #d1d5db; padding-left: 6px; margin-bottom: 4px; }
+.clip-link { color: #2563eb; text-decoration: none; font-weight: 500; display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.clip-actions { display: flex; gap: 4px; }
+.clip-actions button { padding: 3px 6px; font-size: 11px; }
+.footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e5e7eb; padding-top: 8px; }
+.footer a { color: #374151; font-size: 12px; }
+.empty { text-align: center; color: #6b7280; padding: 20px 0; }
